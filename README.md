@@ -32,7 +32,7 @@
 
 <br/>
 
-> 📍 *India* | 🏢 *StormX* | 🌐 [darkboy.pro](https://darkboy.pro)
+> 📍 *India* | 🏢 *StormX* | 🌐 [darkboy.bio](https://darkboy.bio)
 
 </td>
 </tr>
@@ -81,7 +81,7 @@
 <br/><br/>
 <a href="https://gravatar.com/kittywinged08204a8ab0.card"><img src="./gravatar-profile-card.svg?v=1" width="415" alt="Darkboy Gravatar profile card"/></a>
 <br/><br/>
-<a href="https://darkboy.pro"><img src="https://img.shields.io/badge/Website-e879f9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
+<a href="https://darkboy.bio"><img src="https://img.shields.io/badge/Website-e879f9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
 
 <br/><br/>
 
